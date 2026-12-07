@@ -6,6 +6,7 @@ A Student Management System developed using React and Vite.
 
 ## Dashboard Preview
 
+
 ![Student Management System Dashboard](2026-12-07%20(1).png)
 
 ## Technologies Used
